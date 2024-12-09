@@ -11,7 +11,8 @@
 | server | listen | 443 ssl; | 必須 | HTTPS通信を有効化するため |
 | server | server_name | localhost; | 必須 | サーバ名を設定し、適切なリクエストを処理するため |
 | server | root | /path/to/frontend; | 必須 | 静的ファイルの提供元を指定するため |
-| server | error_page | 404 /404.html; | 必須 | ステータスコードに対して明示的にエラーページを指定するため |
+| server | error_page | 404 /404.html; | 必須 | ステータスコードに対してエラーページを明示するため |
+| server | return | 301 https://$host$request_uri; | 必須 | リダイレクトを行うため |
 | server | index | index.html; | 必須 | デフォルトで提供するファイルを指定するため |
 | server | ssl_certificate | /path/to/ssl/certificate.crt; | 必須 | HTTPS通信のSSL証明書を設定するため |
 | server | ssl_certificate_key | /path/to/ssl/private.key; | 必須 | SSL証明書の秘密鍵を指定するため |
