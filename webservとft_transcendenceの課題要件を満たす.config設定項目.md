@@ -15,6 +15,7 @@
 | server | return | 301 https://$host$request_uri; | 必須 | リダイレクトを行うため |
 | server | client_max_body_size | 10M; | 必須 | DoS攻撃対策のため |
 | server | index | index.html; | 必須 | デフォルトで提供するファイルを指定するため |
+| server | autoindex | on; | 必須 | ディレクトリリスニングを行うため |
 | server | ssl_certificate | /path/to/ssl/certificate.crt; | 必須 | HTTPS通信のSSL証明書を設定するため |
 | server | ssl_certificate_key | /path/to/ssl/private.key; | 必須 | SSL証明書の秘密鍵を指定するため |
 | server | ssl_protocols | TLSv1.2 TLSv1.3; | 必須 | 使用するTLSプロトコルを指定するため |
