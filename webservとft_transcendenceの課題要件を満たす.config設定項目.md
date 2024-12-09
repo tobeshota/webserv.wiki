@@ -21,6 +21,7 @@
 | server | ssl_protocols | TLSv1.2 TLSv1.3; | 必須 | 使用するTLSプロトコルを指定するため |
 | server | ssl_ciphers | HIGH:!aNULL:!MD5; | 必須 | 安全な暗号化スイートを指定するため |
 | location / | alias | /path/to/alias; | 任意 | URIの不透明性を上げるため |
+| location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
 | location / | root | /path/to/frontend; | 必須 | 静的ファイルの提供元を設定するため |
 | location / | index | index.html; | 必須 | 静的コンテンツのデフォルトページを指定するため |
 | location /ws/ | proxy_pass | http://backend:3000; | 必須 | WebSocket通信をバックエンドにプロキシするため |
