@@ -24,6 +24,7 @@
 | location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
 | location / | root | /path/to/frontend; | 必須 | 静的ファイルの提供元を設定するため |
 | location / | index | index.html; | 必須 | 静的コンテンツのデフォルトページを指定するため |
+| location / | client_max_body_size | 10M; | 必須 | DoS攻撃対策のため |
 | location /ws/ | proxy_pass | http://backend:3000; | 必須 | WebSocket通信をバックエンドにプロキシするため |
 | location /ws/ | proxy_http_version | 1.1; | 必須 | WebSocket通信にHTTP/1.1を使用するため |
 | location /ws/ | proxy_set_header | Upgrade $http_upgrade; | 必須 | WebSocket通信プロトコルのアップグレードを設定するため |
