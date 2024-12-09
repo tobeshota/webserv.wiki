@@ -32,3 +32,4 @@
 | location /api/ | proxy_set_header | X-Real-IP $remote_addr; | 必須 | クライアントのIPアドレスをバックエンドに伝えるため |
 | location /api/ | proxy_set_header | X-Forwarded-For $proxy_add_x_forwarded_for; | 必須 | リクエストの元となるIPアドレスを伝えるため |
 | location /api/ | proxy_set_header | X-Forwarded-Proto $scheme; | 必須 | 使用中のプロトコル（HTTP/HTTPS）を伝えるため |
+| すべて | # | なし | 任意 | コメントアウトはあると便利だから | 
