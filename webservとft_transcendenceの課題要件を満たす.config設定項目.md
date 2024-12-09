@@ -26,6 +26,7 @@
 | location / | index | index.html; | 必須 | 静的コンテンツのデフォルトページを指定するため |
 | location / | client_max_body_size | 10M; | 必須 | DoS攻撃対策のため |
 | location / | autoindex | on; | 必須 | ディレクトリリスニングを行うため |
+| location / | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
 | location /ws/ | proxy_pass | http://backend:3000; | 必須 | WebSocket通信をバックエンドにプロキシするため |
 | location /ws/ | proxy_http_version | 1.1; | 必須 | WebSocket通信にHTTP/1.1を使用するため |
 | location /ws/ | proxy_set_header | Upgrade $http_upgrade; | 必須 | WebSocket通信プロトコルのアップグレードを設定するため |
