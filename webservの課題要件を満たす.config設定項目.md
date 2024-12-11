@@ -1,6 +1,7 @@
 セクション | ディレクティブ | パラメータ
 -- | -- | --
 events | worker_connections | 1024;
+http | keepalive_timeout | 65;
 server | listen | 80 default_server;
 server | server_name | example.com;
 server | root | /var/www/html;
