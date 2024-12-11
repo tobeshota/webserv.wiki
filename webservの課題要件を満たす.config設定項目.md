@@ -1,6 +1,5 @@
 セクション | ディレクティブ | パラメータ
 -- | -- | --
-http | worker_processes | auto;
 http | proxy_request_buffering | on;
 events | worker_connections | 1024;
 server | listen | 80 default_server;
