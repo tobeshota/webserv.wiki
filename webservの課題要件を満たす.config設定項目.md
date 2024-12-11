@@ -2,7 +2,6 @@
 -- | -- | --
 http | worker_processes | auto;
 http | proxy_request_buffering | on;
-http | add_header | Set-Cookie "name=value";
 events | worker_connections | 1024;
 server | listen | 80 default_server;
 server | listen | 443 ssl;
@@ -19,4 +18,3 @@ location | limit_except | GET POST DELETE;
 location | client_max_body_size | 10M;
 location | autoindex | on;
 location | proxy_request_buffering | on;
-location | add_header | Set-Cookie "name=value";
