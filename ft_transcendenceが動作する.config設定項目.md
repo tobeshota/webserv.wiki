@@ -2,7 +2,7 @@
 |------------|-----------------------------|------------------------------------------------------------|------------|------------------------------------------|
 | http       | worker_processes           | auto;                                                      | 必須       | サーバの並列処理数を設定するため              |
 | http       | sendfile                   | on;                                                        | 必須       | ファイル転送のパフォーマンスを最適化するため      |
-| http       | keepalive_timeout          | 65;                                                        | 必須       | 接続のタイムアウト時間を設定するため          |
+| http       | keepalive_timeout          | 65;                                                        | 必須       | サーバが永久にハングしないようにするため          |
 | http       | gzip                       | on;                                                        | 任意       | 帯域幅を節約し、レスポンス速度を向上させるため     |
 | http       | gzip_types                 | text/plain text/css application/json application/javascript; | 任意       | Gzipで圧縮するMIMEタイプを指定するため         |
 | events     | worker_connections         | 1024;                                                      | 必須       | 同時接続数の上限を設定するため                |
