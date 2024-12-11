@@ -2,7 +2,6 @@
 -- | -- | --
 events | worker_connections | 1024;
 server | listen | 80 default_server;
-server | listen | 443 ssl;
 server | server_name | example.com;
 server | root | /var/www/html;
 server | error_page | 404 /404.html;
