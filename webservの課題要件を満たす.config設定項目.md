@@ -9,7 +9,6 @@ server | return | 301 https://$host$request_uri;
 server | client_max_body_size | 10M;
 server | index | index.html index.htm;
 server | autoindex | on;
-location | alias | /path/to/alias;
 location | limit_except | GET POST DELETE;
 location | client_max_body_size | 10M;
 location | autoindex | on;
