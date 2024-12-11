@@ -2,7 +2,7 @@
 |------------|----------------|------------|------|------------|
 | http | worker_processes | auto; | 任意 | サーバの並列処理数を設定するため |
 | http | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
-| http | upstream | 任意のupstreamブロック | 必須 | 負荷分散を実装するため |
+| http | upstream | 任意のupstreamブロック名 | 必須 | 負荷分散を実装するため |
 | http | add_header | Cache-control "no-store"; | 任意 | Cache-control，Set-Cookie等を指定するため |
 | http | sendfile | on; | 必須 | ファイル転送のパフォーマンスを最適化するため |
 | http | keepalive_timeout | 65; | 必須 | サーバが永久にハングしないようにするため |
@@ -22,6 +22,7 @@
 | server | ssl_certificate_key | /path/to/ssl/private.key; | 必須 | SSL証明書の秘密鍵を指定するため |
 | server | ssl_protocols | TLSv1.2 TLSv1.3; | 必須 | 使用するTLSプロトコルを指定するため |
 | server | ssl_ciphers | HIGH:!aNULL:!MD5; | 必須 | 安全な暗号化スイートを指定するため |
+| location / | proxy_pass | URL | 必須 | 負荷分散を実装するため |
 | location / | alias | /path/to/alias; | 任意 | URIの不透明性を上げるため |
 | location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
 | location / | root | /path/to/frontend; | 必須 | 静的ファイルの提供元を設定するため |
