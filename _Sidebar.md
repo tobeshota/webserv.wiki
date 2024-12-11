@@ -1,7 +1,7 @@
 * [[HOME]]
 * [[要件定義書]]
 * [[仕様書]]
-* [[実装する.config設定項目]]  
+* [[webserv設定項目仕様書]]  
   * [[webservとft_transcendenceの課題要件を満たす.config設定項目]]
   * [[webservの課題要件を満たす.config設定項目]]  
   * [[ft_transcendenceが動作する.config設定項目]]
