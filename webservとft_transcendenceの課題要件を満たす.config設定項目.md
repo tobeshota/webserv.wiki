@@ -2,6 +2,7 @@
 |------------|----------------|------------|------|------------|
 | http | worker_processes | auto; | 任意 | サーバの並列処理数を設定するため |
 | http | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
+| http | add_header | Cache-control "no-store"; | 任意 | Cache-control，Set-Cookie等を指定するため |
 | http | sendfile | on; | 必須 | ファイル転送のパフォーマンスを最適化するため |
 | http | keepalive_timeout | 65; | 必須 | サーバが永久にハングしないようにするため |
 | http | gzip | on; | 任意 | 帯域幅を節約し、レスポンス速度を向上させるため |
