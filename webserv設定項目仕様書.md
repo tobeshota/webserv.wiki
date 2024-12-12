@@ -9,6 +9,7 @@
 | http | gzip | on; | 任意 | 帯域幅を節約し、レスポンス速度を向上させるため |
 | http | gzip_types | text/plain text/css application/json application/javascript; | 任意 | Gzipで圧縮するMIMEタイプを指定するため |
 | http | error_log | file [_level_]; | 任意 | エラーのロギングのため |
+| http | access_log | path; | 任意 | リクエストのロギングのため |
 | events | worker_connections | 1024; | 必須 | 同時接続数の上限を設定するため |
 | server | listen | 80; | 必須 | HTTP通信のポートを指定するため |
 | server | listen | 443 ssl; | 必須 | HTTPS通信を有効化するため |
@@ -24,6 +25,7 @@
 | server | ssl_protocols | TLSv1.2 TLSv1.3; | 必須 | 使用するTLSプロトコルを指定するため |
 | server | ssl_ciphers | HIGH:!aNULL:!MD5; | 必須 | 安全な暗号化スイートを指定するため |
 | server | error_log | file [_level_]; | 任意 | エラーのロギングのため |
+| server | access_log | path; | 任意 | リクエストのロギングのため |
 | location / | proxy_pass | URL | 必須 | 負荷分散を実装するため |
 | location / | alias | /path/to/alias; | 任意 | URIの不透明性を上げるため |
 | location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
