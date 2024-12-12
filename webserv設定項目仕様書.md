@@ -8,6 +8,7 @@
 | http | keepalive_timeout | 65; | 必須 | サーバが永久にハングしないようにするため |
 | http | gzip | on; | 任意 | 帯域幅を節約し、レスポンス速度を向上させるため |
 | http | gzip_types | text/plain text/css application/json application/javascript; | 任意 | Gzipで圧縮するMIMEタイプを指定するため |
+| http | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | events | worker_connections | 1024; | 必須 | 同時接続数の上限を設定するため |
 | server | listen | 80; | 必須 | HTTP通信のポートを指定するため |
 | server | listen | 443 ssl; | 必須 | HTTPS通信を有効化するため |
@@ -22,6 +23,7 @@
 | server | ssl_certificate_key | /path/to/ssl/private.key; | 必須 | SSL証明書の秘密鍵を指定するため |
 | server | ssl_protocols | TLSv1.2 TLSv1.3; | 必須 | 使用するTLSプロトコルを指定するため |
 | server | ssl_ciphers | HIGH:!aNULL:!MD5; | 必須 | 安全な暗号化スイートを指定するため |
+| server | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | location / | proxy_pass | URL | 必須 | 負荷分散を実装するため |
 | location / | alias | /path/to/alias; | 任意 | URIの不透明性を上げるため |
 | location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
@@ -30,6 +32,7 @@
 | location / | client_max_body_size | 10M; | 必須 | DoS攻撃対策のため |
 | location / | autoindex | on; | 必須 | ディレクトリリスニングを行うため |
 | location / | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
+| location / | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | location /ws/ | proxy_pass | http://backend:3000; | 必須 | WebSocket通信をバックエンドにプロキシするため |
 | location /ws/ | proxy_http_version | 1.1; | 必須 | WebSocket通信にHTTP/1.1を使用するため |
 | location /ws/ | proxy_set_header | Upgrade $http_upgrade; | 必須 | WebSocket通信プロトコルのアップグレードを設定するため |
