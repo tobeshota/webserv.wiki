@@ -10,6 +10,8 @@
 | http | gzip_types | text/plain text/css application/json application/javascript; | 任意 | Gzipで圧縮するMIMEタイプを指定するため |
 | http | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | http | access_log | path; | 任意 | リクエストのロギングのため |
+| http | allow | address; | 任意 | 不正アクセス防止のため |
+| http | deny | address; | 任意 | 不正アクセス防止のため |
 | events | worker_connections | 1024; | 必須 | 同時接続数の上限を設定するため |
 | server | listen | 80; | 必須 | HTTP通信のポートを指定するため |
 | server | listen | 443 ssl; | 必須 | HTTPS通信を有効化するため |
@@ -26,6 +28,8 @@
 | server | ssl_ciphers | HIGH:!aNULL:!MD5; | 必須 | 安全な暗号化スイートを指定するため |
 | server | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | server | access_log | path; | 任意 | リクエストのロギングのため |
+| server | allow | address; | 任意 | 不正アクセス防止のため |
+| server | deny | address; | 任意 | 不正アクセス防止のため |
 | location / | proxy_pass | URL | 必須 | 負荷分散を実装するため |
 | location / | alias | /path/to/alias; | 任意 | URIの不透明性を上げるため |
 | location / | limit_except | GET POST DELETE; | 必須 | URI毎に不正なメソッドを無効化するため |
@@ -35,6 +39,8 @@
 | location / | autoindex | on; | 必須 | ディレクトリリスニングを行うため |
 | location / | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
 | location / | error_log | file [_level_]; | 任意 | エラーのロギングのため |
+| location | allow | address; | 任意 | 不正アクセス防止のため |
+| location | deny | address; | 任意 | 不正アクセス防止のため |
 | location /ws/ | proxy_pass | http://backend:3000; | 必須 | WebSocket通信をバックエンドにプロキシするため |
 | location /ws/ | proxy_http_version | 1.1; | 必須 | WebSocket通信にHTTP/1.1を使用するため |
 | location /ws/ | proxy_set_header | Upgrade $http_upgrade; | 必須 | WebSocket通信プロトコルのアップグレードを設定するため |
