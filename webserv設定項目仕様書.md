@@ -6,8 +6,6 @@
 | http | add_header | Cache-control "no-store"; | 任意 | Cache-control，Set-Cookie等を指定するため |
 | http | sendfile | on; | 必須 | ファイル転送のパフォーマンスを最適化するため |
 | http | keepalive_timeout | 65; | 必須 | サーバが永久にハングしないようにするため |
-| http | gzip | on; | 任意 | 帯域幅を節約し、レスポンス速度を向上させるため |
-| http | gzip_types | text/plain text/css application/json application/javascript; | 任意 | Gzipで圧縮するMIMEタイプを指定するため |
 | http | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | http | access_log | path; | 任意 | リクエストのロギングのため |
 | http | allow | address; | 任意 | 不正アクセス防止のため |
