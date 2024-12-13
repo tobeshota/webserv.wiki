@@ -1,3 +1,3 @@
 * [[HOME]]
-* [[要件定義書]]
+* [[Requirements Specification]]
 * [[webserv設定項目仕様書]]
