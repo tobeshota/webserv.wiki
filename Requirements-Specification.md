@@ -1,17 +1,17 @@
 **Webserv** is a web server that supports HTTP/HTTPS communication.
 
+---
+
 ### Purpose of Development
 It is to learn about the functionality and architecture of web servers.
 
 ### Functional Requirements
 Webserv fulfills the key functional requirements of _nginx_:
 - Support for HTTP request methods: `GET`, `HEAD`, `POST`, `PUT`, `DELETE`, `OPTIONS`, `TRACE`, `CONNECT`, `PATCH`
-- Delivery of static files and execution of CGI scripts
-- Return of appropriate HTTP status codes
 - SSL/TLS encryption
-- Provision of default error pages
+- Delivery of static files
+- Execution of CGI scripts
 - Session management using cookies
-- Directory listing
 - Proxy functionality
 - Caching
 
