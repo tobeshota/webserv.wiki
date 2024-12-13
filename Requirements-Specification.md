@@ -1,7 +1,3 @@
-**webserv** is a HTTP/HTTPS server in C++98.
-
----
-
 ### Purpose of Development
 It is to learn about the functionality and architecture of web servers.
 
