@@ -27,4 +27,4 @@
 | proxy_send_timeout | 60s; | レスポンスのタイムアウトを設定するため |
 | alias | /path/to/alias; | URIの不透明性を上げるため |
 | limit_except | GET POST DELETE; | URI毎に不正なメソッドを無効化するため |
-| # | なし | コメントアウトはあると便利だから |
+| # | コメントアウトする文字列 | 保守性と可読性の向上のため |
