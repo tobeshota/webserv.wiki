@@ -8,8 +8,6 @@
 | http | keepalive_timeout | 65; | 必須 | サーバが永久にハングしないようにするため |
 | http | error_log | file [_level_]; | 任意 | エラーのロギングのため |
 | http | access_log | path; | 任意 | リクエストのロギングのため |
-| http | allow | address; | 任意 | 不正アクセス防止のため |
-| http | deny | address; | 任意 | 不正アクセス防止のため |
 | events | worker_connections | 1024; | 必須 | 同時接続数の上限を設定するため |
 | server | listen | 80; | 必須 | HTTP通信のポートを指定するため |
 | server | listen | 443 ssl; | 必須 | HTTPS通信を有効化するため |
