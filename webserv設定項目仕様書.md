@@ -1,7 +1,6 @@
 | セクション | ディレクティブ | パラメータ | 要否　 | 必要な理由 |
 |------------|----------------|------------|------|------------|
 | http | worker_processes | auto; | 任意 | サーバの並列処理数を設定するため |
-| http | proxy_request_buffering | on; | 必須 | チャンクリクエストをサーバーでアンチャンクするため |
 | http | upstream | 任意のupstreamブロック名 | 必須 | 負荷分散を実装するため |
 | http | add_header | Cache-control "no-store"; | 任意 | Cache-control，Set-Cookie等を指定するため |
 | http | sendfile | on; | 必須 | ファイル転送のパフォーマンスを最適化するため |
