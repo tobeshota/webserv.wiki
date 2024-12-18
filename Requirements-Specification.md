@@ -23,3 +23,4 @@ webserv fulfills the key non-functional requirements of _nginx_:
 - Support for a high number of simultaneous connections using non-blocking I/O
 - Prevention of indefinite hanging through timeout mechanisms
 - Compatibility with the latest version of Google Chrome
+- The branch coverage of unit tests must be at least 85%
