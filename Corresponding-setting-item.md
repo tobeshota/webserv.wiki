@@ -1,4 +1,4 @@
-webserv supports the following [nginx directives](https://nginx.org/en/docs/dirindex.html):
+webserv supports the following [_nginx_ directives](https://nginx.org/en/docs/dirindex.html):
 
 | Directive | Reasons |
 |------------|------------|
