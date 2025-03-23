@@ -3,19 +3,15 @@ It is to learn about the functionality and architecture of web servers.
 
 ### Functional Requirements
 webserv fulfills the key functional requirements of _nginx_:
-- Support for HTTP request methods: `GET`, `HEAD`, `POST`, `PUT`, `DELETE`, `OPTIONS`, `TRACE`, `CONNECT`, `PATCH`
-- SSL/TLS encryption
+- Support for HTTP request methods: `GET`, `POST`, `DELETE`
 - Serve a static website
-- Execution of CGI scripts
-- Session management using cookies
-- Proxy functionality
-- Caching
+- Execution of CGI scripts(Python or Shell scripts only)
 
 ```Example Configuration
-+-----------+        HTTPS/HTTP        +-----------+      HTTP       +-----------+
-|  Client   | <----------------------> |  webserv  | <-------------> |  Backend  |
-+-----------+                          +-----------+                 +-----------+
-   Browser                         Web Server/Proxy Server              Backend
++-----------+        HTTP              +-----------+
+|  Client   | <----------------------> |  webserv  |
++-----------+                          +-----------+
+   Browser                               Web Server
 ```
 
 ### Non-functional Requirements
