@@ -1,4 +1,4 @@
 * [[HOME]]
 * [[Requirements Specification]]
 * [[webserv設定項目仕様書]]
-* [[設計図]]
+* [[Architecture diagram]]
