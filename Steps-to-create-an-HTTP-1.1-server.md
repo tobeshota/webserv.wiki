@@ -8,15 +8,11 @@ This is a summary of the steps we took to create an HTTP/1.1 server.
 HTTPサーバとは，**HTTPという通信規約**に則った上で，**ソケット**を用いて，クライアントからの入力（HTTPリクエスト）に対して出力（HTTPレスポンス）を行う機能またはこれを提供するコンピュータのことです．
 私たちの旅は，HTTPとは単なる入出力の形式を定めたものに過ぎないことを理解することから始まりました．
 
-1. webとはなにかについての理解を深める
-	* [『Webを支える技術 -HTTP、URI、HTML、そしてREST』](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)が役に立ちました
-
-1. ソケットを用いた入出力に慣れる
-	* 「echoサーバ C言語」と調べるといくらか記事が出てきます
-
-1. HTTPという通信規約についての理解を深める
-	* [渋川よしき(2024)．『Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術』．オライリージャパン](https://www.oreilly.co.jp/books/9784814400836/)は無料です！
-
+| steps | reference |
+|-----|-----|
+|webとはなにかについての理解を深める|[『Webを支える技術 -HTTP、URI、HTML、そしてREST』](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)|
+|ソケットを用いた入出力に慣れる|🔍「echoサーバ C言語」|
+|HTTPという通信規約についての理解を深める|[渋川よしき(2024)．『Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術』．オライリージャパン](https://www.oreilly.co.jp/books/9784814400836/)|
 
 ### Requirements Specification
 ここでは，「どんなHTTP/1.1サーバを作るか」を決めます．
