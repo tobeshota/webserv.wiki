@@ -1,39 +1,54 @@
-This is a summary of the steps we took to create `webserv`: an HTTP/1.1 server.
+This is a summary of the steps we took to create *webserv*: an HTTP/1.1 server.
+
 
 ### Table of contents
 * [Preliminary research](#preliminary-research)
 * [Requirements Specification](#requirements-specification)
 * [Design](#design)
 
-### Preliminary research
-An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP communication protocol**.
-Our journey began with the understanding that HTTP is merely a format for input and output.
+---
+
+# Preliminary research
+An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP**.  
+
+Our journey began with the understanding that **HTTP is merely a format for input and output**.
 
 | | steps | reference |
 |-----|-----|-----|
-|1|deepen understanding of "what is the web?"|["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)|
+|1|deepen understanding of _"what is the web?"_|["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)|
 |2|become familiar with input/output using sockets|🔍 "tcp echo server in C"|
-|3|deepen understanding of the HTTP communication protocol.|["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)|
+|3|deepen understanding of the HTTP|["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)|
 
-### Requirements Specification
-In this section, we decide that "What kind of HTTP/1.1 server should we make?"
-This was decided with reference to the functionality provided by _nginx_.
-This is because _nginx_ is an HTTP/1.1 compliant web server.
-_nginx_ determines what to return in response to client input based on the configuration file items received as arguments at runtime.
-Therefore, the question "What kind of HTTP/1.1 server should we make?" is reduced to "Which of the [items that can be configured in _nginx_](https://nginx.org/en/docs/dirindex.html) should we support?"
+# Requirements Specification
+In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
+
+This was decided with reference to the functionality provided by _nginx_.  
+
+This is because _nginx_ is an HTTP/1.1 compliant web server.  
+
+_nginx_ determines what to return in response to client input based on the configuration file items received as arguments at runtime.  
+
+Therefore, the question  
+
+_"What kind of HTTP/1.1 server should we make?"_  
+
+is reduced to  
+
+_"Which of the [items that can be configured in _nginx_](https://nginx.org/en/docs/dirindex.html) should we support?"_  
+
 After discussions with the team members, we came to the following conclusion:
 
 | | overview |
 |-----|-----|
-|[Requirements Specification](https://github.com/tobeshota/webserv/wiki/Requirements-Specification)|Features and non-functions we would like to achieve with `webserv`|
+|[Requirements Specification](https://github.com/tobeshota/webserv/wiki/Requirements-Specification)|Features and non-functions we would like to achieve with *webserv*|
 |[Corresponding setting item](https://github.com/tobeshota/webserv/wiki/Corresponding-setting-item)|Supported _nginx_ config items to achieve [Requirements Specification](https://github.com/tobeshota/webserv/wiki/Requirements-Specification)|
 
-*As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to this server. If this could be implemented, **webserv** could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
+*As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to webserv. If this could be implemented, webserv could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
 
-### Design
+# Design
 According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows the [Chain of Responsibility](https://refactoring.guru/ja/design-patterns/chain-of-responsibility) principle.
 
 > If the handler does not produce an error, the filters are called. Multiple filters can hook into each location, so that (for example) a response can be compressed and then chunked. The order of their execution is determined at compile-time. Filters have the classic "CHAIN OF RESPONSIBILITY" design pattern: one filter is called, does its work, and then calls the next filter, until the final filter is called, and Nginx finishes up the response.
 
-`webserv` also follows this:
+*webserv* also follows this:
 * [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)
