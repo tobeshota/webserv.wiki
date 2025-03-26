@@ -1,5 +1,5 @@
 This is a summary of the steps we took to create *webserv*: an HTTP/1.1 server.  
-_NOTE: This road is paved. The actual is NEVER straight :)_
+_NOTE: This road is paved. The actual is **NEVER** straight :)_
 
 ### Table of contents
 * [Preliminary research](#preliminary-research)
@@ -8,7 +8,6 @@ _NOTE: This road is paved. The actual is NEVER straight :)_
 
 # Preliminary research
 An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP**.  
-
 Our journey began with the understanding that **HTTP is merely a format for input and output**.
 
 | | steps | reference |
@@ -21,15 +20,11 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
 
 This was decided with reference to the functionality provided by _nginx_. This is because _nginx_ is an HTTP/1.1 compliant web server.  
-
 _nginx_ determines its response to the client based on items in the configuration file. The configuration file is passed as an argument at runtime.  
 
 Therefore, the question  
-
 _"What kind of HTTP/1.1 server should we make?"_  
-
 is reduced to  
-
 _"Which of the [items that can be configured in _nginx_](https://nginx.org/en/docs/dirindex.html) should we support?"_  
 
 After discussions with the team members, we came to the following conclusion:
@@ -42,9 +37,9 @@ After discussions with the team members, we came to the following conclusion:
 *As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to webserv. If this could be implemented, webserv could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
 
 # Design
-According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows the [Chain of Responsibility](https://refactoring.guru/ja/design-patterns/chain-of-responsibility) principle.
+According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows the [Chain of Responsibility](https://refactoring.guru/ja/design-patterns/chain-of-responsibility) principle.  
 
 > If the handler does not produce an error, the filters are called. Multiple filters can hook into each location, so that (for example) a response can be compressed and then chunked. The order of their execution is determined at compile-time. Filters have the classic "CHAIN OF RESPONSIBILITY" design pattern: one filter is called, does its work, and then calls the next filter, until the final filter is called, and Nginx finishes up the response.
 
-*webserv* also follows this:
+*webserv* also follows this:  
 * [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)
