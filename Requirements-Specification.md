@@ -1,5 +1,5 @@
 ### Purpose of Development
-It is to learn about the functionality and architecture of web servers.
+It is to learn about the functionality and architecture of HTTP1.1 servers.
 
 ### Functional Requirements
 webserv fulfills the key functional requirements of _nginx_:
