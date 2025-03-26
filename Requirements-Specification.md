@@ -2,7 +2,7 @@
 It is to learn about the functionality and architecture of HTTP1.1 servers.
 
 ### Functional Requirements
-webserv fulfills the key functional requirements of _nginx_:
+_webserv_ fulfills the key functional requirements of _nginx_:
 - Support for HTTP request methods: `GET`, `POST`, `DELETE`
 - Serve a static website
 - Enable or disable directory listing
@@ -17,7 +17,7 @@ webserv fulfills the key functional requirements of _nginx_:
 ```
 
 ### Non-functional Requirements
-webserv fulfills the key non-functional requirements of _nginx_:
+_webserv_ fulfills the key non-functional requirements of _nginx_:
 - Support for a high number of simultaneous connections using non-blocking I/O
 - Prevention of indefinite hanging through timeout mechanisms
 - Compatibility with the latest version of Google Chrome
