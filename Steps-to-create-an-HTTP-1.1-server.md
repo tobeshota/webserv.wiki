@@ -7,7 +7,7 @@ _NOTE: This road is paved. The actual is **NEVER** straight :)_
 * [Design](#design)
 
 # Preliminary research
-An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP**.  
+An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with **HTTP**.  
 
 Our journey began with the understanding that **HTTP is merely a format for input and output**.
 
