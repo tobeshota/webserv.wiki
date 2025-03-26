@@ -8,7 +8,7 @@ webserv fulfills the key functional requirements of _nginx_:
 - Execution of CGI scripts(Python or Shell scripts only)
 
 ```Example Configuration
-+-----------+        HTTP              +-----------+
++-----------+           HTTP           +-----------+
 |  Client   | <----------------------> |  webserv  |
 +-----------+                          +-----------+
    Browser                               Web Server
