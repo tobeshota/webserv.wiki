@@ -6,8 +6,6 @@ This is a summary of the steps we took to create *webserv*: an HTTP/1.1 server.
 * [Requirements Specification](#requirements-specification)
 * [Design](#design)
 
----
-
 # Preliminary research
 An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP**.  
 
