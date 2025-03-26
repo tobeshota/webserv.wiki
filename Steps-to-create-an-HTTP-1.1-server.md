@@ -8,6 +8,7 @@ _NOTE: This road is paved. The actual is **NEVER** straight :)_
 
 # Preliminary research
 An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with the **HTTP**.  
+
 Our journey began with the understanding that **HTTP is merely a format for input and output**.
 
 | | steps | reference |
@@ -20,6 +21,7 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
 
 This was decided with reference to the functionality provided by _nginx_. This is because _nginx_ is an HTTP/1.1 compliant web server.  
+
 _nginx_ determines its response to the client based on items in the configuration file. The configuration file is passed as an argument at runtime.  
 
 Therefore, the question  
