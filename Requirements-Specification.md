@@ -5,6 +5,8 @@ It is to learn about the functionality and architecture of HTTP1.1 servers.
 webserv fulfills the key functional requirements of _nginx_:
 - Support for HTTP request methods: `GET`, `POST`, `DELETE`
 - Serve a static website
+- Enable or disable directory listing
+- Define an HTTP redirect
 - Execution of CGI scripts(Python or Shell scripts only)
 
 ```Example Configuration
