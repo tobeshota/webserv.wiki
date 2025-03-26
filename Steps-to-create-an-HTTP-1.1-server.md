@@ -15,7 +15,7 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 |-----|-----|-----|
 |1|deepen understanding of _"what is the web?"_|["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)|
 |2|become familiar with input/output using sockets|🔍 "tcp echo server in C"|
-|3|deepen understanding of the HTTP|["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)|
+|3|deepen understanding of HTTP|["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)|
 
 # Requirements Specification
 In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
