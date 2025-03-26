@@ -20,11 +20,9 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 # Requirements Specification
 In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
 
-This was decided with reference to the functionality provided by _nginx_.  
+This was decided with reference to the functionality provided by _nginx_. This is because _nginx_ is an HTTP/1.1 compliant web server.  
 
-This is because _nginx_ is an HTTP/1.1 compliant web server.  
-
-_nginx_ determines what to return in response to client input based on the configuration file items received as arguments at runtime.  
+_nginx_ determines its response to the client based on items in the configuration file. The configuration file is passed as an argument at runtime.  
 
 Therefore, the question  
 
