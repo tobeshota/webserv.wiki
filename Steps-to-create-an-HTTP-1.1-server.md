@@ -43,4 +43,4 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 
 > If the handler does not produce an error, the filters are called. Multiple filters can hook into each location, so that (for example) a response can be compressed and then chunked. The order of their execution is determined at compile-time. Filters have the classic "CHAIN OF RESPONSIBILITY" design pattern: one filter is called, does its work, and then calls the next filter, until the final filter is called, and Nginx finishes up the response.
 
-Following this principle, we designed *webserv* so that: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)
+Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)
