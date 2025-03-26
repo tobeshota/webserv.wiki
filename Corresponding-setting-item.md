@@ -9,4 +9,5 @@ webserv supports the following [_nginx_ directives](https://nginx.org/en/docs/di
 | return | To perform URL redirection |
 | index | To specify the default file |
 | autoindex | To do directory listening |
+| deny | To define a list of accepted HTTP methods |
 | # | To improve maintainability and readability |
