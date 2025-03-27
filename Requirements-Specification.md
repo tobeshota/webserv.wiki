@@ -7,6 +7,7 @@ _webserv_ fulfills the key functional requirements of _nginx_:
 - Serve a static website
 - Enable or disable directory listing
 - Define an HTTP redirect
+- Define a list of accepted HTTP methods
 - Execution of CGI scripts (Python or Shell scripts only)
 
 ```Example Configuration
