@@ -36,7 +36,7 @@ After discussions with the team members, we came to the following conclusion:
 |[Requirements Specification](https://github.com/tobeshota/webserv/wiki/Requirements-Specification)|Functional and non-functional Requirements we would like to achieve|
 |[Corresponding setting item](https://github.com/tobeshota/webserv/wiki/Corresponding-setting-item)|Supported _nginx_ config items to achieve [Requirements Specification](https://github.com/tobeshota/webserv/wiki/Requirements-Specification)|
 
-*As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to webserv. If this could be implemented, webserv could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
+*──As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to webserv. If this could be implemented, webserv could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
 
 # Design
 According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows the [Chain of Responsibility](https://refactoring.guru/ja/design-patterns/chain-of-responsibility) principle.  
