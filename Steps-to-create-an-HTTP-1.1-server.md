@@ -13,9 +13,9 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 
 | | steps | references |
 |-----|-----|-----|
-|1|deepen understanding of _"what is the web?"_|<ul><li>["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)</li><li>[tetz-akaneya/what-happens-when-JA](https://github.com/tetz-akaneya/what-happens-when-JA)</li></ul>|
-|2|become familiar with input/output using sockets|<ul><li>🔍 "tcp echo server in C"</li></ul>|
-|3|deepen understanding of HTTP|<ul><li>["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)</li><li>[RFC 9110 - HTTP Semantics (RFC 9110) 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc9110.html)</li></ul>|
+|1|Overview of the web world|<ul><li>["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)</li><li>[tetz-akaneya/what-happens-when-JA](https://github.com/tetz-akaneya/what-happens-when-JA)</li></ul>|
+|2|Become familiar with input/output using sockets|<ul><li>🔍 "tcp echo server in C"</li></ul>|
+|3|Deepen understanding of HTTP|<ul><li>["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)</li><li>[RFC 9110 - HTTP Semantics (RFC 9110) 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc9110.html)</li></ul>|
 
 # Requirements Specification
 In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
