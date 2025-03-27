@@ -18,16 +18,16 @@ Our journey began with the understanding that **HTTP is merely a format for inpu
 |3|Deepen understanding of HTTP|<ul><li>["Real World HTTP 第3版 ミニ版: 歴史とコードに学ぶインターネットとウェブ技術"](https://www.oreilly.co.jp/books/9784814400836/)</li><li>[RFC 9110 - HTTP Semantics (RFC 9110) 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc9110.html)</li></ul>|
 
 # Requirements Specification
-In this section, we decide that _"What kind of HTTP/1.1 server should we make?"_  
+In this section, we decide that _"what kind of HTTP/1.1 server should we make?"_  
 
 This was decided with reference to the functionality provided by _nginx_. This is because _nginx_ is an HTTP/1.1 compliant web server.  
 
 _nginx_ determines its response to the client based on items in the configuration file. The configuration file is passed as an argument at runtime.  
 
 Therefore, the question  
-_"What kind of HTTP/1.1 server should we make?"_  
+_"what kind of HTTP/1.1 server should we make?"_  
 is reduced to  
-_"Which of the [items that can be configured in _nginx_](https://nginx.org/en/docs/dirindex.html) should we support?"_  
+_"which of the [items that can be configured in _nginx_](https://nginx.org/en/docs/dirindex.html) should we support?"_  
 
 After discussions with the team members, we came to the following conclusion:
 
