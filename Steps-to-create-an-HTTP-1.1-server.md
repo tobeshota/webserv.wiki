@@ -11,7 +11,7 @@ An HTTP server is a computer that provides output (HTTP response) in response to
 
 Our journey began with the understanding that **HTTP is merely a format for input and output**.
 
-| | steps | reference |
+| | steps | references |
 |-----|-----|-----|
 |1|deepen understanding of _"what is the web?"_|<ul><li>["Webを支える技術 -HTTP、URI、HTML、そしてREST"](https://www.amazon.co.jp/Webを支える技術-HTTP、URI、HTML、そしてREST-WEB-PRESS-plus/dp/4774142042)</li><br><li>[tetz-akaneya/what-happens-when-JA](https://github.com/tetz-akaneya/what-happens-when-JA)</li></ul>|
 |2|become familiar with input/output using sockets|<ul><li>🔍 "tcp echo server in C"</li></ul>|
