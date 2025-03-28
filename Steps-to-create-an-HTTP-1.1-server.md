@@ -1,5 +1,5 @@
 This is a summary of the steps we took to create *webserv*: an HTTP/1.1 server.  
-_NOTE: This road is paved. The actual is **NEVER** straight :)_
+_NOTE: This is not the answer :)_
 
 ### Table of contents
 * [Preliminary research](#preliminary-research)
