@@ -1,5 +1,5 @@
 This is a summary of the steps we took to create *webserv*: an HTTP/1.1 server.  
-_NOTE: This is not the answer :)_
+NOTE: This is not _the answer_ :)
 
 ### Table of contents
 * [Preliminary research](#preliminary-research)
