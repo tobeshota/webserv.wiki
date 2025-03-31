@@ -5,6 +5,7 @@ NOTE: This is not _the answer_ :)
 * [Preliminary research](#preliminary-research)
 * [Requirements Specification](#requirements-specification)
 * [Design](#design)
+* [Implementation](#Implementation)
 
 # Preliminary research
 An HTTP server is a computer that provides output (HTTP response) in response to input (HTTP request) from a client using **sockets** in accordance with **HTTP**.  
@@ -45,7 +46,7 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 
 Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram).
 
-# 実装
+# Implementation
 [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)記載の各モジュールごとに担当者を割り当て，実装する．  
 ここでは，次のことにこだわりました:
 
