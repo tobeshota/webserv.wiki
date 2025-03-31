@@ -44,3 +44,21 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 > If the handler does not produce an error, the filters are called. Multiple filters can hook into each location, so that (for example) a response can be compressed and then chunked. The order of their execution is determined at compile-time. Filters have the classic "CHAIN OF RESPONSIBILITY" design pattern: one filter is called, does its work, and then calls the next filter, until the final filter is called, and Nginx finishes up the response.
 
 Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram).
+
+# 実装
+[Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)記載の各モジュールごとに担当者を割り当て，実装する．  
+ここでは，次のことにこだわりました:
+
+### ソフト面
+* チームメンバーを信頼し，関心・敬意を持ち，支援する．  
+_チームメンバーには何度も壁打ちしてもらいました．心強く，多くの学びがありました_  
+_また，チームメンバーのことをちゃんとわかろうとしていただろうか..._  
+* 謙虚な心を忘れない．
+_口で言うのは簡単なんだが，実際に行うのは簡単とは限らない..._  
+* 自分が周囲に与える影響に責任を持つ．  
+_[Brilliant Jerks](https://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html), [Be Kind](https://boz.com/articles/be-kind), ..._
+
+### 技術面
+* 作業スケジュールやモジュール間の責任の範囲についてチームメンバー間で認識を共有する
+* 変更の意図を後から見返せるようにする（ブランチ名にIssue番号をつける，1機能1コミットを徹底する, ...）
+* マージの際のコードレビューでは，変更がIssue記載の意図を最小限の影響範囲で実現するものであるかを考慮する
