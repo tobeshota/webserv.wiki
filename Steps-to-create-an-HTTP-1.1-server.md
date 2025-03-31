@@ -52,9 +52,9 @@ Following this principle, we designed *webserv* as follows: [Architecture diagra
 ### ソフト面
 * チームメンバーを信頼し，関心・敬意を持ち，支援する．  
 _チームメンバーには何度も壁打ちしてもらいました．心強く，多くの学びがありました．また，チームメンバーのことをちゃんとわかろうとしていただろうか..._  
-* 謙虚な心を忘れない．  
+* 自分が置かれた状況を相談する．  
 _口で言うのは簡単なんだが，実際に行うのは簡単とは限らない..._  
-* 自分が周囲に与える影響に責任を持つ．  
+* 謙虚な心を忘れず，自分が周囲に与える影響に責任を持つ．  
 _[Brilliant Jerks](https://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html), [Be Kind](https://boz.com/articles/be-kind), ..._
 
 ### 技術面
