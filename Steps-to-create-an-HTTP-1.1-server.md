@@ -46,19 +46,20 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 
 Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram).
 
-# Implementation
-[Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram)記載の各モジュールごとに担当者を割り当て，実装する．  
-ここでは，次のことにこだわりました:
+# Implementation  
+Each module listed in the [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram) will be assigned to a team member for implementation.  
+The following points were emphasized:
 
-### ソフト面
-* チームメンバーを信頼し，関心・敬意を持ち，支援する．  
-_チームメンバーには何度も壁打ちしてもらいました．心強く，多くの学びがありました．また，チームメンバーのことをちゃんとわかろうとしていただろうか..._  
-* 自分が置かれた状況を相談する．  
-_口で言うのは簡単なんだが，実際に行うのは簡単とは限らない..._  
-* 謙虚な心を忘れず，自分が周囲に与える影響に責任を持つ．  
+### Soft Aspects
+* Trust the team members, show interest and respect, and support them.  
+_I had my team members review my ideas many times. Their support was reassuring, and I learned a lot.  
+On the other hand, I wonder if I really tried to understand my team members..._
+* Consult about my situation.  
+* Remain humble and take responsibility for the impact I have on others.  
 _[Brilliant Jerks](https://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html), [Be Kind](https://boz.com/articles/be-kind), ..._
 
-### 技術面
-* 作業スケジュールやモジュール間の責任の範囲についてチームメンバー間で認識を共有する．
-* 変更の意図を後から見返せるようにする（ブランチ名にIssue番号をつける，意味のある単位でコミットする, ...）．
-* マージの際のコードレビューでは，変更がIssue記載の意図を最小限の影響範囲で実現するものであるかを考慮する．
+### Technical Aspects
+* Share a mutual understanding of the work schedule and the scope of responsibilities between team members.
+* Make the intention behind changes clear and easily revisitable later.  
+_e.g., include issue numbers in branch names, commit in meaningful units, etc._
+* During code reviews for merges, consider whether the changes implement the intentions described in the issue with the least impact possible.
