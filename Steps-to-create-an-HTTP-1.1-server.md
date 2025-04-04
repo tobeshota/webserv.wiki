@@ -40,7 +40,7 @@ After discussions with the team members, we came to the following conclusion:
 *As an aside, I really wanted to add **TLS handshake** and **proxy** functionality to webserv. If this could be implemented, webserv could be used as a server for many web applications. However, due to time constraints, these features were not included in this version of the project...*
 
 # Design
-According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows [Chain of Responsibility](https://refactoring.guru/design-patterns/chain-of-responsibility) principle.  
+According to [Emiller’s Guide To Nginx Module Development](https://www.evanmiller.org/nginx-modules-guide.html), _nginx_ follows the [Chain of Responsibility](https://refactoring.guru/design-patterns/chain-of-responsibility) principle.  
 
 > If the handler does not produce an error, the filters are called. Multiple filters can hook into each location, so that (for example) a response can be compressed and then chunked. The order of their execution is determined at compile-time. Filters have the classic "CHAIN OF RESPONSIBILITY" design pattern: one filter is called, does its work, and then calls the next filter, until the final filter is called, and Nginx finishes up the response.
 
