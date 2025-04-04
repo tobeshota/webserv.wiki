@@ -47,7 +47,7 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram).
 
 # Implementation  
-Each module listed in the [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram) will be assigned to a team member for implementation.  
+Each module listed in [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram) will be assigned to a team member for implementation.  
 The following points were emphasized:
 
 ### Soft Aspects
