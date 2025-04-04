@@ -56,7 +56,6 @@ _I had my team members review my ideas many times. Their support was reassuring,
 On the other hand, I wonder if I really tried to understand my team members..._
 * Consult about my situation.  
 * Remain humble and take responsibility for the impact I have on others.  
-_[Brilliant Jerks](https://www.brendangregg.com/blog/2017-11-13/brilliant-jerks.html), [Be Kind](https://boz.com/articles/be-kind), ..._
 
 ### Technical Aspects
 * Share a mutual understanding of the work schedule and the scope of responsibilities between team members.
