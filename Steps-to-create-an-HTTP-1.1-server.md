@@ -5,7 +5,7 @@ NOTE: This is not _the answer_ :)
 * [Preliminary research](#preliminary-research)
 * [Requirements Specification](#requirements-specification)
 * [Design](#design)
-* [Implementation](#Implementation)
+* [Implementation and testing](#Implementation-and-testing)
 * [After the Festival](#After-the-Festival)
 
 # Preliminary research
@@ -47,7 +47,7 @@ According to [Emiller’s Guide To Nginx Module Development](https://www.evanmil
 
 Following this principle, we designed *webserv* as follows: [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram).
 
-# Implementation  
+# Implementation and testing
 Each module listed in [Architecture diagram](https://github.com/tobeshota/webserv/wiki/Architecture-diagram) will be assigned to a team member for implementation.  
 The following points were emphasized:
 
@@ -69,8 +69,7 @@ _e.g., include issue numbers in branch names, commit in meaningful units, etc._
 _Some time has passed since we released webserv._  
 
 _Now that the lingering excitement has finally begun to settle into memory,_  
-_I find myself thinking—those days really were fun._  
-_I was alive back then._  
+_I find myself thinking—those days really were fun. I was alive back then._  
 
 _It’s a wonderful feeling, to love a project._  
-_And you know… [our spacewalk](https://scrapbox.io/guide-to-the-galaxy/) isn’t over just yet._  
+_And you know… [our spacewalk](https://scrapbox.io/guide-to-the-galaxy/) isn’t over just yet._
