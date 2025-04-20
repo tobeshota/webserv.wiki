@@ -2,7 +2,7 @@
 It is to learn about the functionality and architecture of HTTP1.1 servers.
 
 ### Functional Requirements
-_webserv_ fulfills the key functional requirements of _nginx_:
+_webserv_ fulfills the key functional requirements of [nginx](https://nginx.org/):
 - Support for HTTP request methods: `GET`, `POST`, `DELETE`
 - Serve a static website
 - Enable or disable directory listing
