@@ -72,4 +72,4 @@ _Now that the lingering excitement has finally begun to settle into memory,_
 _I find myself thinking—those days really were fun. I was alive back then._  
 
 _It’s a wonderful feeling, to love a project._  
-_And you know… [our spacewalk](https://scrapbox.io/guide-to-the-galaxy/) isn’t over just yet._
+_And you know… [our spacewalk](https://scrapbox.io/guide-to-the-galaxy/) isn’t over just yet :D_
